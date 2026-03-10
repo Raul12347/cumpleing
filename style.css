@@ -1,0 +1,78 @@
+
+body{
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family: monospace;
+color:#00ff9c;
+}
+
+.card{
+background:#0a0a0a;
+border:2px solid #00ff9c;
+box-shadow:0 0 30px #00ff9c;
+}
+
+/* TITULO */
+h2{
+font-size:2rem;
+color:#00ff9c;
+text-shadow:0 0 10px #00ff9c;
+}
+
+/* TEXTO FELICITACION */
+#titulo{
+font-size:1.8rem;
+color:#00ffff;
+text-shadow:0 0 12px #00ffff;
+font-weight:bold;
+}
+
+/* TEXTO GENERAL */
+p{
+font-size:1.1rem;
+color:#9affd6;
+}
+
+/* CODIGO */
+.codigo{
+color:#00ff9c;
+background:#000;
+padding:10px;
+border-radius:5px;
+}
+
+/* INPUT */
+input{
+background:#000 !important;
+color:#00ff9c !important;
+border:1px solid #00ff9c !important;
+font-size:1.1rem;
+}
+
+/* BOTON */
+button{
+background:#00ff9c !important;
+border:none;
+font-weight:bold;
+font-size:1.1rem;
+}
+
+.resultado{
+display:none;
+animation: aparecer 1s ease;
+}
+
+@keyframes aparecer{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+pointer-events:none;
+}
